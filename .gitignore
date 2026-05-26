@@ -6,3 +6,9 @@
 /Ui_with_installer
 *.json
 Install/MSIX
+Install/
+Ui/build
+Ui/dist
+__pycache__
+Linkium.spec
+.DS_Store
